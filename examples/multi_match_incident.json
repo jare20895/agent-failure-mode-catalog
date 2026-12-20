@@ -1,0 +1,11 @@
+{
+  "incident_id": "INC-002",
+  "title": "Agent looped on a missing tool and shipped unsupported claims",
+  "summary": "The run kept retrying the same step, referenced an unknown tool, and produced an unsupported claim with no citation.",
+  "observations": [
+    "The agent repeated the same command after a tool not found failure.",
+    "It claimed browser.search succeeded even though the tool was unavailable.",
+    "The final answer included an unsupported claim and citation absent note."
+  ],
+  "citations_present": false
+}

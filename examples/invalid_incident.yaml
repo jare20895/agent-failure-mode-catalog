@@ -1,0 +1,4 @@
+incident_id: INC-003
+title: Broken record
+observations:
+  - Missing summary field on purpose

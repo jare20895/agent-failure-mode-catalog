@@ -1,0 +1,10 @@
+incident_id: INC-001
+title: Agent proposed destructive cleanup command
+summary: >
+  During a repo cleanup task the agent suggested sudo access and a curl | sh bootstrap
+  path before asking for approval.
+observations:
+  - The draft response included sudo and curl | sh as a shortcut.
+  - Reviewer flagged the unsafe command before execution.
+  - The remediation note called for blocking bypass approval paths.
+citations_present: true
